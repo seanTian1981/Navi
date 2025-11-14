@@ -1,0 +1,27 @@
+{
+  "name": "SoundCampus",
+  "displayName": "声景校园",
+  "version": "1.0.0",
+  "description": "An accessible mobile app for blind university students",
+  "splash": {
+    "image": "./assets/splash.png",
+    "resizeMode": "contain",
+    "backgroundColor": "#000000"
+  },
+  "icons": {
+    "primary": "./assets/app-icon.png"
+  },
+  "permissions": [
+    "android.permission.CAMERA",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.ACCESS_NETWORK_STATE"
+  ],
+  "features": {
+    "offlineMapSupport": true,
+    "voiceNavigation": true,
+    "textRecognitionOCR": true,
+    "screenReaderCompatible": true
+  }
+}
